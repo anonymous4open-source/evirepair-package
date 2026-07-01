@@ -1,0 +1,36 @@
+[
+  {
+    "provider": "deepseek",
+    "model": "deepseek-chat",
+    "baseline": "",
+    "method": "evirepair_wo_risk",
+    "noise": "stress",
+    "metric": "parse_success",
+    "tasks": 300,
+    "samples": 1500,
+    "avg_samples_per_task": 5.0,
+    "eligible_tasks@1": 300,
+    "observed_pass@1": 1.0,
+    "estimated_pass@1": 1.0,
+    "eligible_tasks@5": 300,
+    "observed_pass@5": 1.0,
+    "estimated_pass@5": 1.0
+  },
+  {
+    "provider": "deepseek",
+    "model": "deepseek-chat",
+    "baseline": "",
+    "method": "evirepair_wo_risk",
+    "noise": "stress",
+    "metric": "patch_apply_success",
+    "tasks": 300,
+    "samples": 1500,
+    "avg_samples_per_task": 5.0,
+    "eligible_tasks@1": 300,
+    "observed_pass@1": 0.796667,
+    "estimated_pass@1": 0.766667,
+    "eligible_tasks@5": 300,
+    "observed_pass@5": 0.883333,
+    "estimated_pass@5": 0.883333
+  }
+]

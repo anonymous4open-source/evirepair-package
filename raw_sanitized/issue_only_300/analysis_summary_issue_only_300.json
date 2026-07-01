@@ -1,0 +1,95 @@
+{
+  "report": {
+    "total_instances": 300,
+    "submitted_instances": 300,
+    "completed_instances": 123,
+    "resolved_instances": 10,
+    "unresolved_instances": 113,
+    "empty_patch_instances": 0,
+    "error_instances": 177
+  },
+  "status_counts": {
+    "resolved": 10,
+    "unresolved": 113,
+    "error": 177
+  },
+  "category_counts": {
+    "resolved": 10,
+    "unresolved": 113,
+    "patch_apply_failed": 165,
+    "malformed_patch": 12
+  },
+  "category_group_counts": {
+    "resolved": 10,
+    "unresolved": 113,
+    "patch_quality": 177
+  },
+  "rates": {
+    "pass_at_1": 0.033333,
+    "completed_resolve_rate": 0.081301,
+    "error_rate": 0.59,
+    "infrastructure_error_rate": 0.0,
+    "patch_quality_error_rate": 0.59
+  },
+  "repo_category_counts": {
+    "astropy": {
+      "resolved": 1,
+      "unresolved": 2,
+      "patch_apply_failed": 2,
+      "malformed_patch": 1
+    },
+    "django": {
+      "resolved": 4,
+      "unresolved": 41,
+      "patch_apply_failed": 68,
+      "malformed_patch": 1
+    },
+    "matplotlib": {
+      "resolved": 2,
+      "unresolved": 8,
+      "patch_apply_failed": 11,
+      "malformed_patch": 2
+    },
+    "mwaskom": {
+      "resolved": 1,
+      "unresolved": 2,
+      "patch_apply_failed": 1
+    },
+    "pallets": {
+      "unresolved": 1,
+      "patch_apply_failed": 2
+    },
+    "psf": {
+      "unresolved": 2,
+      "patch_apply_failed": 4
+    },
+    "pydata": {
+      "patch_apply_failed": 4,
+      "malformed_patch": 1
+    },
+    "pylint-dev": {
+      "patch_apply_failed": 6
+    },
+    "pytest-dev": {
+      "resolved": 1,
+      "unresolved": 4,
+      "patch_apply_failed": 10,
+      "malformed_patch": 2
+    },
+    "scikit-learn": {
+      "unresolved": 14,
+      "patch_apply_failed": 9
+    },
+    "sphinx-doc": {
+      "unresolved": 5,
+      "malformed_patch": 3,
+      "patch_apply_failed": 8
+    },
+    "sympy": {
+      "resolved": 1,
+      "unresolved": 34,
+      "malformed_patch": 2,
+      "patch_apply_failed": 40
+    }
+  }
+}

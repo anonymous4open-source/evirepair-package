@@ -1,0 +1,52 @@
+[
+  {
+    "method": "Issue-only",
+    "submitted_subset": 50,
+    "resolved": 4,
+    "resolved_rate": 0.08,
+    "unresolved": 18,
+    "errors": 28,
+    "completed": 22,
+    "resolved_ids": [
+      "astropy__astropy-6938",
+      "django__django-10914",
+      "mwaskom__seaborn-3010",
+      "pytest-dev__pytest-11143"
+    ]
+  },
+  {
+    "method": "EviRepair",
+    "submitted_subset": 50,
+    "resolved": 6,
+    "resolved_rate": 0.12,
+    "unresolved": 36,
+    "errors": 8,
+    "completed": 42,
+    "resolved_ids": [
+      "astropy__astropy-6938",
+      "django__django-10924",
+      "django__django-11039",
+      "pytest-dev__pytest-11143",
+      "scikit-learn__scikit-learn-10297",
+      "sphinx-doc__sphinx-10325"
+    ]
+  },
+  {
+    "method": "BM25+structure",
+    "submitted_subset": 50,
+    "resolved": 7,
+    "resolved_rate": 0.14,
+    "unresolved": 33,
+    "errors": 10,
+    "completed": 40,
+    "resolved_ids": [
+      "astropy__astropy-6938",
+      "django__django-10924",
+      "django__django-11039",
+      "mwaskom__seaborn-3010",
+      "psf__requests-1963",
+      "scikit-learn__scikit-learn-10297",
+      "sphinx-doc__sphinx-10325"
+    ]
+  }
+]

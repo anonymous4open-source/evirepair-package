@@ -1,0 +1,30 @@
+[
+  {
+    "provider": "deepseek",
+    "model": "deepseek-chat",
+    "baseline": "",
+    "method": "issue_only",
+    "noise": "clean",
+    "metric": "parse_success",
+    "tasks": 300,
+    "samples": 300,
+    "avg_samples_per_task": 1.0,
+    "eligible_tasks@1": 300,
+    "observed_pass@1": 1.0,
+    "estimated_pass@1": 1.0
+  },
+  {
+    "provider": "deepseek",
+    "model": "deepseek-chat",
+    "baseline": "",
+    "method": "issue_only",
+    "noise": "clean",
+    "metric": "patch_apply_success",
+    "tasks": 300,
+    "samples": 300,
+    "avg_samples_per_task": 1.0,
+    "eligible_tasks@1": 300,
+    "observed_pass@1": 0.076667,
+    "estimated_pass@1": 0.076667
+  }
+]

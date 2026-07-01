@@ -1,0 +1,80 @@
+[
+  {
+    "attempts": "Attempts - 1",
+    "checked": true,
+    "date": "2025-05-26",
+    "family": "SWE-agent",
+    "models": [
+      "claude-4-sonnet-20250514"
+    ],
+    "name": "SWE-agent + Claude 4 Sonnet",
+    "note": "",
+    "resolved_count": 170,
+    "resolved_percent": 56.67
+  },
+  {
+    "attempts": null,
+    "checked": true,
+    "date": "2024-10-25",
+    "family": "OpenHands",
+    "models": [
+      "claude-3-5-sonnet-20241022"
+    ],
+    "name": "OpenHands + CodeAct v2.1 (claude-3-5-sonnet-20241022)",
+    "note": "",
+    "resolved_count": 125,
+    "resolved_percent": 41.67
+  },
+  {
+    "attempts": null,
+    "checked": false,
+    "date": "2024-12-02",
+    "family": "Agentless",
+    "models": [
+      "claude-3-5-sonnet-20241022"
+    ],
+    "name": "Agentless-1.5 + Claude-3.5 Sonnet (20241022)",
+    "note": "",
+    "resolved_count": 122,
+    "resolved_percent": 40.67
+  },
+  {
+    "attempts": null,
+    "checked": false,
+    "date": "2024-06-21",
+    "family": "AutoCodeRover",
+    "models": [
+      "gpt-4o-2024-05-13"
+    ],
+    "name": "AutoCodeRover (v20240620) + GPT 4o (2024-05-13)",
+    "note": "",
+    "resolved_count": 92,
+    "resolved_percent": 30.67
+  },
+  {
+    "attempts": null,
+    "checked": true,
+    "date": "2025-01-11",
+    "family": "Moatless",
+    "models": [
+      "deepseek-chat"
+    ],
+    "name": "Moatless Tools + Deepseek V3",
+    "note": "",
+    "resolved_count": 92,
+    "resolved_percent": 30.67
+  },
+  {
+    "attempts": "Attempts - 2+",
+    "checked": false,
+    "date": "2025-06-09",
+    "family": "KGCompass",
+    "models": [
+      "deepseek-v3"
+    ],
+    "name": "KGCompass + DeepSeek V3",
+    "note": "",
+    "resolved_count": 110,
+    "resolved_percent": 36.67
+  }
+]

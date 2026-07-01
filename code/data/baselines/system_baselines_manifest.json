@@ -1,0 +1,77 @@
+[
+  {
+    "baseline_id": "agentless",
+    "display_name": "Agentless",
+    "category": "workflow",
+    "source_url": "https://github.com/OpenAutoCoder/Agentless",
+    "paper_url": "https://arxiv.org/abs/2407.01489",
+    "expected_artifacts": [
+      "per-task selected patch or SWE-bench predictions JSONL",
+      "model id and provider",
+      "cost and wall-clock metadata when available",
+      "SWE-bench evaluation report"
+    ],
+    "normalization": "Use normalize_system_baseline_results.py on the predictions JSONL, then evaluate_repair_passk.py.",
+    "local_status": "not_run"
+  },
+  {
+    "baseline_id": "autocoderover",
+    "display_name": "AutoCodeRover",
+    "category": "agent",
+    "source_url": "https://github.com/AutoCodeRoverSG/auto-code-rover",
+    "paper_url": "https://arxiv.org/abs/2404.05427",
+    "expected_artifacts": [
+      "selected_patch.json or SWE-bench predictions JSONL",
+      "task list and setup map",
+      "model id and provider",
+      "SWE-bench evaluation report"
+    ],
+    "normalization": "Export selected patches to task_id/model_patch JSONL, then run normalize_system_baseline_results.py.",
+    "local_status": "not_run"
+  },
+  {
+    "baseline_id": "specrover",
+    "display_name": "SpecRover",
+    "category": "agent",
+    "source_url": "https://github.com/AutoCodeRoverSG/auto-code-rover",
+    "paper_url": "https://arxiv.org/abs/2408.02232",
+    "expected_artifacts": [
+      "per-task final patch",
+      "specification/reviewer trace when available",
+      "model id and provider",
+      "SWE-bench evaluation report"
+    ],
+    "normalization": "Use the same patch JSONL contract as AutoCodeRover once SpecRover artifacts are exported.",
+    "local_status": "not_run"
+  },
+  {
+    "baseline_id": "swe-agent",
+    "display_name": "SWE-agent",
+    "category": "agent",
+    "source_url": "https://github.com/SWE-agent/SWE-agent",
+    "paper_url": "https://arxiv.org/abs/2405.15793",
+    "expected_artifacts": [
+      "SWE-agent predictions JSONL",
+      "trajectory logs",
+      "model id and provider",
+      "SWE-bench evaluation report"
+    ],
+    "normalization": "Use normalize_system_baseline_results.py directly if predictions contain instance_id/model_patch.",
+    "local_status": "not_run"
+  },
+  {
+    "baseline_id": "openhands",
+    "display_name": "OpenHands",
+    "category": "agent platform",
+    "source_url": "https://github.com/OpenHands/OpenHands",
+    "paper_url": "https://arxiv.org/abs/2407.16741",
+    "expected_artifacts": [
+      "final patch per task",
+      "agent trajectory or conversation logs",
+      "model id and provider",
+      "SWE-bench evaluation report"
+    ],
+    "normalization": "Export final patches to task_id/model_patch JSONL, then normalize and evaluate.",
+    "local_status": "not_run"
+  }
+]

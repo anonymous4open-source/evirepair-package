@@ -1,0 +1,91 @@
+{
+  "report": {
+    "total_instances": 300,
+    "submitted_instances": 300,
+    "completed_instances": 259,
+    "resolved_instances": 50,
+    "unresolved_instances": 209,
+    "empty_patch_instances": 0,
+    "error_instances": 41
+  },
+  "status_counts": {
+    "resolved": 50,
+    "unresolved": 209,
+    "error": 41
+  },
+  "category_counts": {
+    "resolved": 50,
+    "unresolved": 209,
+    "patch_apply_failed": 39,
+    "malformed_patch": 2
+  },
+  "category_group_counts": {
+    "resolved": 50,
+    "unresolved": 209,
+    "patch_quality": 41
+  },
+  "rates": {
+    "pass_at_1": 0.166667,
+    "completed_resolve_rate": 0.19305,
+    "error_rate": 0.136667,
+    "infrastructure_error_rate": 0.0,
+    "patch_quality_error_rate": 0.136667
+  },
+  "repo_category_counts": {
+    "astropy": {
+      "resolved": 3,
+      "unresolved": 2,
+      "patch_apply_failed": 1
+    },
+    "django": {
+      "resolved": 23,
+      "unresolved": 74,
+      "patch_apply_failed": 17
+    },
+    "matplotlib": {
+      "unresolved": 19,
+      "patch_apply_failed": 3,
+      "malformed_patch": 1
+    },
+    "mwaskom": {
+      "resolved": 1,
+      "unresolved": 3
+    },
+    "pallets": {
+      "unresolved": 3
+    },
+    "psf": {
+      "unresolved": 4,
+      "patch_apply_failed": 2
+    },
+    "pydata": {
+      "resolved": 1,
+      "unresolved": 4
+    },
+    "pylint-dev": {
+      "unresolved": 4,
+      "patch_apply_failed": 2
+    },
+    "pytest-dev": {
+      "resolved": 3,
+      "unresolved": 12,
+      "patch_apply_failed": 2
+    },
+    "scikit-learn": {
+      "resolved": 4,
+      "unresolved": 18,
+      "patch_apply_failed": 1
+    },
+    "sphinx-doc": {
+      "resolved": 4,
+      "unresolved": 10,
+      "patch_apply_failed": 1,
+      "malformed_patch": 1
+    },
+    "sympy": {
+      "resolved": 11,
+      "unresolved": 56,
+      "patch_apply_failed": 10
+    }
+  }
+}

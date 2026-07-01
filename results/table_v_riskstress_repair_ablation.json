@@ -1,0 +1,40 @@
+{
+  "setting": {
+    "dataset": "SWE-bench Lite",
+    "tasks": 300,
+    "backend": "DeepSeek-Chat",
+    "noise": "risk-stress",
+    "top_k": 10,
+    "serialized_evidence_budget": 2400
+  },
+  "rows": [
+    {
+      "method": "EviRepair",
+      "pass_at_1": "48/300",
+      "pass_at_5": "73/300",
+      "apply_at_5": 0.89,
+      "distractor_exposure": 0.049
+    },
+    {
+      "method": "EviRepair w/o Risk Filtering",
+      "pass_at_1": "48/300",
+      "pass_at_5": "70/300",
+      "apply_at_5": 0.883333,
+      "distractor_exposure": 0.108
+    },
+    {
+      "method": "EviRepair w/o Behavior Grounding",
+      "pass_at_1": "48/300",
+      "pass_at_5": "63/300",
+      "apply_at_5": 0.876667,
+      "distractor_exposure": 0.049
+    },
+    {
+      "method": "EviRepair w/o Constraint-First Packing",
+      "pass_at_1": "33/300",
+      "pass_at_5": "57/300",
+      "apply_at_5": 0.796667,
+      "distractor_exposure": 0.079
+    }
+  ]
+}
